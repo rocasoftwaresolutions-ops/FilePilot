@@ -72,7 +72,7 @@ Los nombres de productos, marcas y componentes de terceros pertenecen a sus resp
 
 - **Proyecto:** ROCA Software Solutions
 - **Sitio web:** _Añadir la dirección oficial cuando esté publicada._
-- **Correo de contacto:** mailto:rocasoftwaresolutions@gmail.com
+- **Correo de contacto:** rocasoftwaresolutions@gmail.com
 
 ## Estado de licencia en GitHub
 
