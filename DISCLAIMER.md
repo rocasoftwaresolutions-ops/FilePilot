@@ -91,4 +91,3 @@ Para consultas relacionadas con este aviso, utiliza los canales oficiales de con
 
 © 2026 ROCA Software Solutions. Derechos reservados, según corresponda a cada componente y titular.
 
-> **Nota:** este documento es una propuesta general de condiciones informativas y no constituye asesoría jurídica. Conviene revisarlo con un profesional del derecho antes de publicarlo, especialmente para confirmar los derechos de uso que deseas otorgar y el alcance de cualquier limitación de responsabilidad.
