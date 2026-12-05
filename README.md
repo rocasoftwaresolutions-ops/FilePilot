@@ -12,7 +12,7 @@ Consulta la sección **Releases** de este repositorio para encontrar las version
 
 | Aplicación | Descripción | Versión | Descarga |
 |---|---|---|---|
-| _Nombre de la aplicación_ | _Descripción breve_ | _Versión publicada_ | [Ver Releases](../../releases) |
+| FilePilot | Smart File Organizer | v1.0 | [Ver Releases](../../releases) |
 
 La tabla se actualizará conforme se publiquen aplicaciones. Revisa las notas de cada versión para conocer cambios, requisitos y posibles limitaciones.
 
